@@ -1,0 +1,7 @@
+# Copy this file to local.properties and set sdk.dir to your Android SDK.
+# Android Studio installs the SDK under:
+#   Windows: C:\Users\<you>\AppData\Local\Android\Sdk
+# After copying, the line should look like (escape backslashes):
+# sdk.dir=C\:\\Users\\<you>\\AppData\\Local\\Android\\Sdk
+
+sdk.dir=C\:\\Users\\YOUR_USERNAME\\AppData\\Local\\Android\\Sdk
